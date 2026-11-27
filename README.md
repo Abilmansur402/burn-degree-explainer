@@ -64,6 +64,20 @@ The first run downloads Moondream 2 from Hugging Face (several GB). A GPU with 8
 
 Without the photos in `data/` the app still works; only the example photos and the "similar labelled photos" thumbnails are missing.
 
+### Run in GitHub Codespaces (no local install, CPU only)
+
+On the repository page: **Code → Codespaces → Create codespace on main**, then in its terminal:
+
+```bash
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+pip install -r requirements.txt
+python scripts/download_weights.py
+BURN_NO_BROWSER=1 python app.py
+```
+
+Codespaces offers to open port 7860 in the browser (or use the **Ports** tab). Without a GPU one photo takes a few seconds.
+The first start downloads Moondream 2 and the weights, about 10–15 minutes. A codespace stops after 30 idle minutes.
+
 Command line:
 
 ```bash

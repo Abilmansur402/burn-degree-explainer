@@ -190,7 +190,7 @@ with gr.Blocks(title="Степень ожога: как думает модел�
     rule.change(lambda i, l, r: run(i, l, r) if i is not None else [gr.skip()] * len(outputs), [inp, level, rule], outputs)
 
 class TunnelHttps:
-    """VS Code port forwarding (*.devtunnels.ms) serves the page over https but does not send X-Forwarded-Proto,
+    """VS Code port forwarding (*.devtunnels.ms) and GitHub Codespaces (*.app.github.dev) serve the page over https but do not send X-Forwarded-Proto,
     so Gradio would build http:// URLs and the browser blocks the upload. Mark such requests as https."""
 
     def __init__(self, app):
@@ -200,7 +200,7 @@ class TunnelHttps:
         if scope["type"] in ("http", "websocket"):
             hd = dict(scope["headers"])
             host = (hd.get(b"x-forwarded-host") or hd.get(b"host") or b"").split(b",")[0].strip()
-            if host.endswith(b".devtunnels.ms"):
+            if host.endswith((b".devtunnels.ms", b".app.github.dev")):
                 rest = [(k, v) for k, v in scope["headers"] if k not in (b"x-forwarded-proto", b"x-forwarded-host")]
                 scope = dict(scope, headers=rest + [(b"x-forwarded-proto", b"https"), (b"x-forwarded-host", host)])
         await self.app(scope, receive, send)
