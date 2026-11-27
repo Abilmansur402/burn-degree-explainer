@@ -1,0 +1,29 @@
+images 1078 {'wound_hidden': 947, 'random_hidden': 947, 'crop': 947, 'text_masked': 250} only burn dataset 130
+occ/f0 ep01 train 0.744 val 0.833 val_bal 0.551
+occ/f0 ep02 train 0.474 val 0.655 val_bal 0.746
+occ/f0 ep03 train 0.439 val 0.621 val_bal 0.725
+occ/f0 ep04 train 0.385 val 0.722 val_bal 0.709
+occ/f0 ep05 train 0.291 val 0.641 val_bal 0.742
+occ/f0 ep06 train 0.284 val 0.655 val_bal 0.746
+occ/f0 ep07 train 0.225 val 0.621 val_bal 0.746
+occ/f0 ep08 train 0.210 val 0.616 val_bal 0.727
+occ/f0 ep09 train 0.236 val 0.710 val_bal 0.771
+occ/f0 early stop at ep9, best ep3
+retrained 0 0.8195
+fold 0: 188 maps, 4.8 min
+occ/f1 ep01 train 0.664 val 0.712 val_bal 0.639
+occ/f1 ep02 train 0.550 val 0.629 val_bal 0.693
+occ/f1 ep03 train 0.450 val 0.508 val_bal 0.802
+occ/f1 ep04 train 0.421 val 0.504 val_bal 0.788
+occ/f1 ep05 train 0.368 val 0.477 val_bal 0.822
+occ/f1 ep06 train 0.325 val 0.471 val_bal 0.817
+occ/f1 ep07 train 0.289 val 0.502 val_bal 0.795
+occ/f1 ep08 train 0.238 val 0.506 val_bal 0.780
+occ/f1 ep09 train 0.216 val 0.512 val_bal 0.789
+occ/f1 ep10 train 0.167 val 0.498 val_bal 0.809
+occ/f1 ep11 train 0.173 val 0.518 val_bal 0.802
+occ/f1 ep12 train 0.139 val 0.515 val_bal 0.806
+occ/f1 early stop at ep12, best ep6
+retrained 1 0.8231
+fold 1: 190 maps, 10.1 min
+done

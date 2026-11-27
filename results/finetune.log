@@ -1,0 +1,327 @@
+phash:   0%|          | 0/1601 [00:00<?, ?it/s]phash:   2%|2         | 34/1601 [00:00<00:04, 338.41it/s]phash:  13%|#2        | 206/1601 [00:00<00:01, 1146.50it/s]phash:  20%|##        | 321/1601 [00:00<00:01, 722.51it/s] phash:  26%|##5       | 415/1601 [00:00<00:01, 784.74it/s]phash:  31%|###1      | 504/1601 [00:00<00:01, 763.67it/s]phash:  41%|####      | 653/1601 [00:00<00:00, 967.59it/s]phash:  47%|####7     | 759/1601 [00:00<00:01, 819.64it/s]phash:  53%|#####3    | 850/1601 [00:01<00:00, 785.21it/s]phash:  58%|#####8    | 935/1601 [00:01<00:01, 650.78it/s]phash:  63%|######2   | 1007/1601 [00:01<00:01, 441.95it/s]phash:  70%|######9   | 1114/1601 [00:01<00:00, 552.38it/s]phash:  74%|#######4  | 1192/1601 [00:01<00:00, 593.49it/s]phash:  79%|#######9  | 1265/1601 [00:02<00:00, 478.30it/s]phash:  83%|########2 | 1326/1601 [00:02<00:00, 405.42it/s]phash:  86%|########6 | 1377/1601 [00:02<00:00, 372.24it/s]phash:  89%|########8 | 1421/1601 [00:02<00:00, 364.84it/s]phash:  91%|#########1| 1462/1601 [00:02<00:00, 359.22it/s]phash:  94%|#########3| 1501/1601 [00:02<00:00, 348.94it/s]phash:  96%|#########6| 1538/1601 [00:02<00:00, 326.74it/s]phash:  98%|#########8| 1572/1601 [00:03<00:00, 328.21it/s]phash: 100%|##########| 1601/1601 [00:03<00:00, 515.01it/s]
+load:   0%|          | 0/1078 [00:00<?, ?it/s]load:   2%|2         | 23/1078 [00:00<00:04, 219.35it/s]load:   6%|6         | 68/1078 [00:00<00:02, 351.68it/s]load:  12%|#2        | 130/1078 [00:00<00:02, 470.96it/s]load:  17%|#7        | 184/1078 [00:00<00:01, 496.27it/s]load:  22%|##1       | 234/1078 [00:00<00:02, 309.25it/s]load:  25%|##5       | 273/1078 [00:00<00:02, 315.32it/s]load:  29%|##9       | 313/1078 [00:00<00:02, 332.93it/s]load:  33%|###2      | 351/1078 [00:01<00:02, 317.84it/s]load:  37%|###6      | 395/1078 [00:01<00:01, 348.09it/s]load:  40%|####      | 433/1078 [00:01<00:01, 353.28it/s]load:  44%|####3     | 471/1078 [00:01<00:02, 292.69it/s]load:  48%|####8     | 522/1078 [00:01<00:01, 344.80it/s]load:  53%|#####2    | 567/1078 [00:01<00:01, 369.13it/s]load:  56%|#####6    | 607/1078 [00:01<00:01, 374.70it/s]load:  61%|######    | 656/1078 [00:01<00:01, 405.84it/s]load:  65%|######4   | 699/1078 [00:02<00:01, 307.87it/s]load:  68%|######8   | 737/1078 [00:02<00:01, 324.15it/s]load:  72%|#######1  | 774/1078 [00:02<00:00, 315.05it/s]load:  75%|#######5  | 811/1078 [00:02<00:00, 322.88it/s]load:  78%|#######8  | 846/1078 [00:02<00:00, 276.53it/s]load:  81%|########1 | 876/1078 [00:02<00:01, 185.62it/s]load:  86%|########6 | 928/1078 [00:02<00:00, 246.21it/s]load:  90%|########9 | 970/1078 [00:03<00:00, 279.23it/s]load:  95%|#########4| 1020/1078 [00:03<00:00, 328.32it/s]load:  98%|#########8| 1060/1078 [00:03<00:00, 334.76it/s]load: 100%|##########| 1078/1078 [00:03<00:00, 323.55it/s]
+head_only/f0 ep01 train 0.863 val 0.897 val_bal 0.634 lr 1.0e-03
+head_only/f0 ep02 train 0.727 val 0.770 val_bal 0.638 lr 1.0e-03
+head_only/f0 ep03 train 0.677 val 0.768 val_bal 0.625 lr 1.0e-03
+head_only/f0 ep04 train 0.634 val 0.759 val_bal 0.719 lr 1.0e-03
+head_only/f0 ep05 train 0.578 val 0.709 val_bal 0.739 lr 1.0e-03
+head_only/f0 ep06 train 0.578 val 0.740 val_bal 0.731 lr 1.0e-03
+head_only/f0 ep07 train 0.540 val 0.701 val_bal 0.772 lr 1.0e-03
+head_only/f0 ep08 train 0.516 val 0.659 val_bal 0.753 lr 1.0e-03
+head_only/f0 ep09 train 0.504 val 0.648 val_bal 0.755 lr 1.0e-03
+head_only/f0 ep10 train 0.505 val 0.675 val_bal 0.756 lr 1.0e-03
+head_only/f0 ep11 train 0.493 val 0.672 val_bal 0.751 lr 1.0e-03
+head_only/f0 ep12 train 0.497 val 0.603 val_bal 0.713 lr 1.0e-03
+head_only/f0 ep13 train 0.491 val 0.669 val_bal 0.752 lr 1.0e-03
+head_only/f0 ep14 train 0.463 val 0.637 val_bal 0.758 lr 1.0e-03
+head_only/f0 ep15 train 0.448 val 0.610 val_bal 0.736 lr 5.0e-04
+head_only/f0 ep16 train 0.439 val 0.621 val_bal 0.754 lr 5.0e-04
+head_only/f0 ep17 train 0.436 val 0.608 val_bal 0.754 lr 5.0e-04
+head_only/f0 ep18 train 0.431 val 0.618 val_bal 0.767 lr 2.5e-04
+head_only/f0 early stop at ep18, best ep12
+{"best_epoch": 12, "stopped_epoch": 18, "best_val_loss": 0.6026368141174316, "val_bal": 0.712913763066202, "train_loss_at_best": 0.49663007259368896, "config": "head_only", "fold": 0, "test": {"balanced_accuracy": 0.791906902407352, "accuracy": 0.786046511627907, "kappa_quadratic": 0.7747846343865793}}
+top4_blocks/f0 ep01 train 0.744 val 0.833 val_bal 0.551 lr 1.0e-03
+top4_blocks/f0 ep02 train 0.474 val 0.655 val_bal 0.746 lr 1.0e-03
+top4_blocks/f0 ep03 train 0.439 val 0.621 val_bal 0.725 lr 1.0e-03
+top4_blocks/f0 ep04 train 0.385 val 0.722 val_bal 0.709 lr 1.0e-03
+top4_blocks/f0 ep05 train 0.291 val 0.641 val_bal 0.742 lr 1.0e-03
+top4_blocks/f0 ep06 train 0.283 val 0.655 val_bal 0.746 lr 5.0e-04
+top4_blocks/f0 ep07 train 0.225 val 0.621 val_bal 0.746 lr 5.0e-04
+top4_blocks/f0 ep08 train 0.210 val 0.616 val_bal 0.727 lr 5.0e-04
+top4_blocks/f0 ep09 train 0.236 val 0.709 val_bal 0.771 lr 2.5e-04
+top4_blocks/f0 early stop at ep9, best ep3
+{"best_epoch": 3, "stopped_epoch": 9, "best_val_loss": 0.6206215023994446, "val_bal": 0.7246806039488966, "train_loss_at_best": 0.43852147459983826, "config": "top4_blocks", "fold": 0, "test": {"balanced_accuracy": 0.8194506043352313, "accuracy": 0.8, "kappa_quadratic": 0.8030250029150634}}
+head_only/f1 ep01 train 0.823 val 0.857 val_bal 0.572 lr 1.0e-03
+head_only/f1 ep02 train 0.729 val 0.780 val_bal 0.669 lr 1.0e-03
+head_only/f1 ep03 train 0.648 val 0.692 val_bal 0.737 lr 1.0e-03
+head_only/f1 ep04 train 0.632 val 0.685 val_bal 0.679 lr 1.0e-03
+head_only/f1 ep05 train 0.596 val 0.647 val_bal 0.703 lr 1.0e-03
+head_only/f1 ep06 train 0.582 val 0.617 val_bal 0.757 lr 1.0e-03
+head_only/f1 ep07 train 0.561 val 0.613 val_bal 0.744 lr 1.0e-03
+head_only/f1 ep08 train 0.556 val 0.618 val_bal 0.725 lr 1.0e-03
+head_only/f1 ep09 train 0.541 val 0.606 val_bal 0.735 lr 1.0e-03
+head_only/f1 ep10 train 0.530 val 0.595 val_bal 0.748 lr 1.0e-03
+head_only/f1 ep11 train 0.521 val 0.577 val_bal 0.769 lr 1.0e-03
+head_only/f1 ep12 train 0.500 val 0.553 val_bal 0.781 lr 1.0e-03
+head_only/f1 ep13 train 0.506 val 0.561 val_bal 0.767 lr 1.0e-03
+head_only/f1 ep14 train 0.497 val 0.567 val_bal 0.777 lr 1.0e-03
+head_only/f1 ep15 train 0.484 val 0.553 val_bal 0.776 lr 5.0e-04
+head_only/f1 ep16 train 0.489 val 0.558 val_bal 0.770 lr 5.0e-04
+head_only/f1 ep17 train 0.514 val 0.580 val_bal 0.747 lr 5.0e-04
+head_only/f1 ep18 train 0.479 val 0.546 val_bal 0.772 lr 5.0e-04
+head_only/f1 ep19 train 0.472 val 0.535 val_bal 0.780 lr 5.0e-04
+head_only/f1 ep20 train 0.471 val 0.534 val_bal 0.780 lr 5.0e-04
+head_only/f1 ep21 train 0.467 val 0.539 val_bal 0.781 lr 5.0e-04
+head_only/f1 ep22 train 0.471 val 0.536 val_bal 0.793 lr 2.5e-04
+head_only/f1 ep23 train 0.468 val 0.549 val_bal 0.770 lr 2.5e-04
+head_only/f1 ep24 train 0.470 val 0.552 val_bal 0.777 lr 2.5e-04
+head_only/f1 ep25 train 0.462 val 0.530 val_bal 0.774 lr 1.3e-04
+head_only/f1 early stop at ep25, best ep19
+{"best_epoch": 19, "stopped_epoch": 25, "best_val_loss": 0.5346330404281616, "val_bal": 0.7804424855241553, "train_loss_at_best": 0.4720301926136017, "config": "head_only", "fold": 1, "test": {"balanced_accuracy": 0.766032364399161, "accuracy": 0.7570093457943925, "kappa_quadratic": 0.7230632866513029}}
+top4_blocks/f1 ep01 train 0.664 val 0.712 val_bal 0.639 lr 1.0e-03
+top4_blocks/f1 ep02 train 0.550 val 0.629 val_bal 0.693 lr 1.0e-03
+top4_blocks/f1 ep03 train 0.450 val 0.508 val_bal 0.802 lr 1.0e-03
+top4_blocks/f1 ep04 train 0.421 val 0.504 val_bal 0.788 lr 1.0e-03
+top4_blocks/f1 ep05 train 0.368 val 0.477 val_bal 0.822 lr 1.0e-03
+top4_blocks/f1 ep06 train 0.324 val 0.471 val_bal 0.817 lr 1.0e-03
+top4_blocks/f1 ep07 train 0.289 val 0.502 val_bal 0.795 lr 1.0e-03
+top4_blocks/f1 ep08 train 0.238 val 0.507 val_bal 0.780 lr 1.0e-03
+top4_blocks/f1 ep09 train 0.215 val 0.511 val_bal 0.784 lr 5.0e-04
+top4_blocks/f1 ep10 train 0.167 val 0.498 val_bal 0.818 lr 5.0e-04
+top4_blocks/f1 ep11 train 0.173 val 0.518 val_bal 0.795 lr 5.0e-04
+top4_blocks/f1 ep12 train 0.139 val 0.515 val_bal 0.806 lr 2.5e-04
+top4_blocks/f1 early stop at ep12, best ep6
+{"best_epoch": 6, "stopped_epoch": 12, "best_val_loss": 0.47118374705314636, "val_bal": 0.816875933676556, "train_loss_at_best": 0.32442280650138855, "config": "top4_blocks", "fold": 1, "test": {"balanced_accuracy": 0.8231018795991076, "accuracy": 0.8271028037383178, "kappa_quadratic": 0.8170192200453549}}
+head_only/f2 ep01 train 0.828 val 0.878 val_bal 0.647 lr 1.0e-03
+head_only/f2 ep02 train 0.724 val 0.807 val_bal 0.634 lr 1.0e-03
+head_only/f2 ep03 train 0.643 val 0.745 val_bal 0.679 lr 1.0e-03
+head_only/f2 ep04 train 0.612 val 0.716 val_bal 0.692 lr 1.0e-03
+head_only/f2 ep05 train 0.551 val 0.665 val_bal 0.723 lr 1.0e-03
+head_only/f2 ep06 train 0.572 val 0.691 val_bal 0.705 lr 1.0e-03
+head_only/f2 ep07 train 0.512 val 0.636 val_bal 0.751 lr 1.0e-03
+head_only/f2 ep08 train 0.505 val 0.634 val_bal 0.772 lr 1.0e-03
+head_only/f2 ep09 train 0.527 val 0.670 val_bal 0.738 lr 1.0e-03
+head_only/f2 ep10 train 0.503 val 0.659 val_bal 0.717 lr 5.0e-04
+head_only/f2 ep11 train 0.483 val 0.635 val_bal 0.719 lr 5.0e-04
+head_only/f2 ep12 train 0.466 val 0.620 val_bal 0.755 lr 5.0e-04
+head_only/f2 ep13 train 0.458 val 0.613 val_bal 0.742 lr 5.0e-04
+head_only/f2 ep14 train 0.463 val 0.624 val_bal 0.746 lr 5.0e-04
+head_only/f2 ep15 train 0.456 val 0.617 val_bal 0.756 lr 5.0e-04
+head_only/f2 ep16 train 0.470 val 0.631 val_bal 0.725 lr 2.5e-04
+head_only/f2 ep17 train 0.450 val 0.611 val_bal 0.732 lr 2.5e-04
+head_only/f2 ep18 train 0.475 val 0.641 val_bal 0.726 lr 2.5e-04
+head_only/f2 ep19 train 0.449 val 0.611 val_bal 0.736 lr 1.3e-04
+head_only/f2 early stop at ep19, best ep13
+{"best_epoch": 13, "stopped_epoch": 19, "best_val_loss": 0.6131851673126221, "val_bal": 0.7424967505612666, "train_loss_at_best": 0.4582010507583618, "config": "head_only", "fold": 2, "test": {"balanced_accuracy": 0.7750864280138284, "accuracy": 0.7767441860465116, "kappa_quadratic": 0.7746443723483903}}
+top4_blocks/f2 ep01 train 0.647 val 0.729 val_bal 0.701 lr 1.0e-03
+top4_blocks/f2 ep02 train 0.434 val 0.624 val_bal 0.792 lr 1.0e-03
+top4_blocks/f2 ep03 train 0.349 val 0.568 val_bal 0.782 lr 1.0e-03
+top4_blocks/f2 ep04 train 0.329 val 0.562 val_bal 0.717 lr 1.0e-03
+top4_blocks/f2 ep05 train 0.250 val 0.529 val_bal 0.762 lr 1.0e-03
+top4_blocks/f2 ep06 train 0.219 val 0.564 val_bal 0.763 lr 1.0e-03
+top4_blocks/f2 ep07 train 0.208 val 0.591 val_bal 0.723 lr 1.0e-03
+top4_blocks/f2 ep08 train 0.167 val 0.554 val_bal 0.760 lr 5.0e-04
+top4_blocks/f2 ep09 train 0.131 val 0.573 val_bal 0.758 lr 5.0e-04
+top4_blocks/f2 ep10 train 0.123 val 0.576 val_bal 0.748 lr 5.0e-04
+top4_blocks/f2 ep11 train 0.138 val 0.617 val_bal 0.749 lr 2.5e-04
+top4_blocks/f2 early stop at ep11, best ep5
+{"best_epoch": 5, "stopped_epoch": 11, "best_val_loss": 0.5286294221878052, "val_bal": 0.761727519792036, "train_loss_at_best": 0.25021541118621826, "config": "top4_blocks", "fold": 2, "test": {"balanced_accuracy": 0.7842905468198208, "accuracy": 0.786046511627907, "kappa_quadratic": 0.8037701407659634}}
+head_only/f3 ep01 train 0.894 val 0.922 val_bal 0.576 lr 1.0e-03
+head_only/f3 ep02 train 0.737 val 0.784 val_bal 0.656 lr 1.0e-03
+head_only/f3 ep03 train 0.720 val 0.738 val_bal 0.715 lr 1.0e-03
+head_only/f3 ep04 train 0.645 val 0.690 val_bal 0.706 lr 1.0e-03
+head_only/f3 ep05 train 0.600 val 0.676 val_bal 0.712 lr 1.0e-03
+head_only/f3 ep06 train 0.637 val 0.773 val_bal 0.562 lr 1.0e-03
+head_only/f3 ep07 train 0.611 val 0.759 val_bal 0.593 lr 1.0e-03
+head_only/f3 ep08 train 0.554 val 0.703 val_bal 0.678 lr 5.0e-04
+head_only/f3 ep09 train 0.532 val 0.671 val_bal 0.697 lr 5.0e-04
+head_only/f3 ep10 train 0.527 val 0.671 val_bal 0.666 lr 5.0e-04
+head_only/f3 ep11 train 0.513 val 0.644 val_bal 0.714 lr 5.0e-04
+head_only/f3 ep12 train 0.506 val 0.646 val_bal 0.712 lr 5.0e-04
+head_only/f3 ep13 train 0.502 val 0.640 val_bal 0.736 lr 5.0e-04
+head_only/f3 ep14 train 0.496 val 0.640 val_bal 0.724 lr 2.5e-04
+head_only/f3 ep15 train 0.500 val 0.661 val_bal 0.684 lr 2.5e-04
+head_only/f3 ep16 train 0.505 val 0.669 val_bal 0.673 lr 2.5e-04
+head_only/f3 ep17 train 0.487 val 0.646 val_bal 0.730 lr 1.3e-04
+head_only/f3 early stop at ep17, best ep11
+{"best_epoch": 11, "stopped_epoch": 17, "best_val_loss": 0.6444205045700073, "val_bal": 0.7140439081615552, "train_loss_at_best": 0.513451337814331, "config": "head_only", "fold": 3, "test": {"balanced_accuracy": 0.7726454305282111, "accuracy": 0.7431192660550459, "kappa_quadratic": 0.7749808543935005}}
+top4_blocks/f3 ep01 train 0.655 val 0.720 val_bal 0.691 lr 1.0e-03
+top4_blocks/f3 ep02 train 0.577 val 0.638 val_bal 0.744 lr 1.0e-03
+top4_blocks/f3 ep03 train 0.459 val 0.574 val_bal 0.752 lr 1.0e-03
+top4_blocks/f3 ep04 train 0.406 val 0.569 val_bal 0.804 lr 1.0e-03
+top4_blocks/f3 ep05 train 0.374 val 0.616 val_bal 0.775 lr 1.0e-03
+top4_blocks/f3 ep06 train 0.329 val 0.677 val_bal 0.729 lr 5.0e-04
+top4_blocks/f3 ep07 train 0.277 val 0.580 val_bal 0.773 lr 5.0e-04
+top4_blocks/f3 ep08 train 0.284 val 0.651 val_bal 0.748 lr 5.0e-04
+top4_blocks/f3 ep09 train 0.255 val 0.673 val_bal 0.737 lr 2.5e-04
+top4_blocks/f3 early stop at ep9, best ep3
+{"best_epoch": 3, "stopped_epoch": 9, "best_val_loss": 0.5738369822502136, "val_bal": 0.752455170102229, "train_loss_at_best": 0.4593625068664551, "config": "top4_blocks", "fold": 3, "test": {"balanced_accuracy": 0.7899467694257941, "accuracy": 0.7614678899082569, "kappa_quadratic": 0.7703828050426254}}
+head_only/f4 ep01 train 0.893 val 0.838 val_bal 0.619 lr 1.0e-03
+head_only/f4 ep02 train 0.753 val 0.737 val_bal 0.693 lr 1.0e-03
+head_only/f4 ep03 train 0.687 val 0.703 val_bal 0.699 lr 1.0e-03
+head_only/f4 ep04 train 0.648 val 0.649 val_bal 0.710 lr 1.0e-03
+head_only/f4 ep05 train 0.647 val 0.643 val_bal 0.726 lr 1.0e-03
+head_only/f4 ep06 train 0.602 val 0.628 val_bal 0.727 lr 1.0e-03
+head_only/f4 ep07 train 0.637 val 0.595 val_bal 0.742 lr 1.0e-03
+head_only/f4 ep08 train 0.586 val 0.576 val_bal 0.725 lr 1.0e-03
+head_only/f4 ep09 train 0.554 val 0.573 val_bal 0.762 lr 1.0e-03
+head_only/f4 ep10 train 0.534 val 0.579 val_bal 0.745 lr 1.0e-03
+head_only/f4 ep11 train 0.562 val 0.559 val_bal 0.735 lr 1.0e-03
+head_only/f4 ep12 train 0.521 val 0.554 val_bal 0.735 lr 1.0e-03
+head_only/f4 ep13 train 0.499 val 0.556 val_bal 0.745 lr 1.0e-03
+head_only/f4 ep14 train 0.500 val 0.548 val_bal 0.734 lr 1.0e-03
+head_only/f4 ep15 train 0.483 val 0.559 val_bal 0.734 lr 1.0e-03
+head_only/f4 ep16 train 0.493 val 0.569 val_bal 0.744 lr 1.0e-03
+head_only/f4 ep17 train 0.488 val 0.556 val_bal 0.745 lr 5.0e-04
+head_only/f4 ep18 train 0.488 val 0.546 val_bal 0.751 lr 5.0e-04
+head_only/f4 ep19 train 0.518 val 0.539 val_bal 0.769 lr 5.0e-04
+head_only/f4 ep20 train 0.485 val 0.533 val_bal 0.740 lr 5.0e-04
+head_only/f4 ep21 train 0.452 val 0.552 val_bal 0.745 lr 5.0e-04
+head_only/f4 ep22 train 0.469 val 0.545 val_bal 0.745 lr 5.0e-04
+head_only/f4 ep23 train 0.458 val 0.547 val_bal 0.722 lr 2.5e-04
+head_only/f4 ep24 train 0.453 val 0.553 val_bal 0.733 lr 2.5e-04
+head_only/f4 ep25 train 0.470 val 0.534 val_bal 0.735 lr 2.5e-04
+head_only/f4 ep26 train 0.455 val 0.547 val_bal 0.739 lr 1.3e-04
+head_only/f4 early stop at ep26, best ep20
+{"best_epoch": 20, "stopped_epoch": 26, "best_val_loss": 0.5333008170127869, "val_bal": 0.7403849394950619, "train_loss_at_best": 0.4851232171058655, "config": "head_only", "fold": 4, "test": {"balanced_accuracy": 0.7504351440521653, "accuracy": 0.7407407407407407, "kappa_quadratic": 0.7052583025830258}}
+top4_blocks/f4 ep01 train 0.697 val 0.716 val_bal 0.678 lr 1.0e-03
+top4_blocks/f4 ep02 train 0.479 val 0.613 val_bal 0.756 lr 1.0e-03
+top4_blocks/f4 ep03 train 0.416 val 0.571 val_bal 0.748 lr 1.0e-03
+top4_blocks/f4 ep04 train 0.383 val 0.524 val_bal 0.749 lr 1.0e-03
+top4_blocks/f4 ep05 train 0.337 val 0.523 val_bal 0.798 lr 1.0e-03
+top4_blocks/f4 ep06 train 0.299 val 0.650 val_bal 0.746 lr 1.0e-03
+top4_blocks/f4 ep07 train 0.340 val 0.541 val_bal 0.762 lr 5.0e-04
+top4_blocks/f4 ep08 train 0.242 val 0.600 val_bal 0.760 lr 5.0e-04
+top4_blocks/f4 ep09 train 0.208 val 0.567 val_bal 0.789 lr 5.0e-04
+top4_blocks/f4 ep10 train 0.191 val 0.610 val_bal 0.766 lr 2.5e-04
+top4_blocks/f4 early stop at ep10, best ep4
+{"best_epoch": 4, "stopped_epoch": 10, "best_val_loss": 0.5244597792625427, "val_bal": 0.7490679880001349, "train_loss_at_best": 0.3829747438430786, "config": "top4_blocks", "fold": 4, "test": {"balanced_accuracy": 0.7981451172940535, "accuracy": 0.8148148148148148, "kappa_quadratic": 0.7755441354292624}}
+{
+ "minutes": 43.5,
+ "n": 1078,
+ "head_only": {
+  "balanced_accuracy": 0.7699050119432069,
+  "accuracy": 0.7606679035250464,
+  "kappa_quadratic": 0.7539889317840367,
+  "recall_per_class": [
+   0.779,
+   0.676,
+   0.854
+  ],
+  "confusion": [
+   [
+    356,
+    85,
+    16
+   ],
+   [
+    58,
+    253,
+    63
+   ],
+   [
+    10,
+    26,
+    211
+   ]
+  ],
+  "mean_val_loss": 0.5856352686882019,
+  "fold_balanced": [
+   0.792,
+   0.766,
+   0.775,
+   0.773,
+   0.75
+  ],
+  "best_epochs": [
+   12,
+   19,
+   13,
+   11,
+   20
+  ],
+  "stopped_epochs": [
+   18,
+   25,
+   19,
+   17,
+   26
+  ]
+ },
+ "top4_blocks": {
+  "balanced_accuracy": 0.7984902483957432,
+  "accuracy": 0.7977736549165121,
+  "kappa_quadratic": 0.7947310647639956,
+  "recall_per_class": [
+   0.825,
+   0.749,
+   0.822
+  ],
+  "confusion": [
+   [
+    377,
+    72,
+    8
+   ],
+   [
+    50,
+    280,
+    44
+   ],
+   [
+    10,
+    34,
+    203
+   ]
+  ],
+  "mean_val_loss": 0.5437462866306305,
+  "fold_balanced": [
+   0.819,
+   0.823,
+   0.784,
+   0.79,
+   0.798
+  ],
+  "best_epochs": [
+   3,
+   6,
+   5,
+   3,
+   4
+  ],
+  "stopped_epochs": [
+   9,
+   12,
+   11,
+   9,
+   10
+  ]
+ },
+ "frozen_logreg": {
+  "balanced_accuracy": 0.7794520212429448,
+  "accuracy": 0.7792207792207793,
+  "kappa_quadratic": 0.7646626431445372,
+  "recall_per_class": [
+   0.823,
+   0.706,
+   0.81
+  ],
+  "confusion": [
+   [
+    376,
+    67,
+    14
+   ],
+   [
+    62,
+    264,
+    48
+   ],
+   [
+    12,
+    35,
+    200
+   ]
+  ]
+ },
+ "top4_minus_frozen_ci95": [
+  -0.005,
+  0.042
+ ],
+ "chosen_by_val_loss": "top4_blocks"
+}
+final/top4_blocks ep01 train 0.646 val 0.728 val_bal 0.669 lr 1.0e-03
+final/top4_blocks ep02 train 0.507 val 0.599 val_bal 0.730 lr 1.0e-03
+final/top4_blocks ep03 train 0.455 val 0.573 val_bal 0.725 lr 1.0e-03
+final/top4_blocks ep04 train 0.408 val 0.489 val_bal 0.790 lr 1.0e-03
+final/top4_blocks ep05 train 0.360 val 0.483 val_bal 0.830 lr 1.0e-03
+final/top4_blocks ep06 train 0.358 val 0.516 val_bal 0.782 lr 1.0e-03
+final/top4_blocks ep07 train 0.306 val 0.458 val_bal 0.826 lr 1.0e-03
+final/top4_blocks ep08 train 0.210 val 0.525 val_bal 0.799 lr 1.0e-03
+final/top4_blocks ep09 train 0.219 val 0.518 val_bal 0.807 lr 1.0e-03
+final/top4_blocks ep10 train 0.268 val 0.633 val_bal 0.748 lr 5.0e-04
+final/top4_blocks ep11 train 0.195 val 0.598 val_bal 0.756 lr 5.0e-04
+final/top4_blocks ep12 train 0.173 val 0.528 val_bal 0.809 lr 5.0e-04
+final/top4_blocks ep13 train 0.136 val 0.551 val_bal 0.787 lr 2.5e-04
+final/top4_blocks early stop at ep13, best ep7
+saved top4_blocks {'best_epoch': 7, 'stopped_epoch': 13, 'best_val_loss': 0.4575408399105072, 'val_bal': 0.8259850031354654, 'train_loss_at_best': 0.3059123158454895}

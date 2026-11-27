@@ -1,0 +1,276 @@
+{
+  "minutes": 43.5,
+  "n": 1078,
+  "per_run": [
+    {
+      "best_epoch": 12,
+      "stopped_epoch": 18,
+      "best_val_loss": 0.6026368141174316,
+      "val_bal": 0.712913763066202,
+      "train_loss_at_best": 0.49663007259368896,
+      "config": "head_only",
+      "fold": 0,
+      "test": {
+        "balanced_accuracy": 0.791906902407352,
+        "accuracy": 0.786046511627907,
+        "kappa_quadratic": 0.7747846343865793
+      }
+    },
+    {
+      "best_epoch": 3,
+      "stopped_epoch": 9,
+      "best_val_loss": 0.6206215023994446,
+      "val_bal": 0.7246806039488966,
+      "train_loss_at_best": 0.43852147459983826,
+      "config": "top4_blocks",
+      "fold": 0,
+      "test": {
+        "balanced_accuracy": 0.8194506043352313,
+        "accuracy": 0.8,
+        "kappa_quadratic": 0.8030250029150634
+      }
+    },
+    {
+      "best_epoch": 19,
+      "stopped_epoch": 25,
+      "best_val_loss": 0.5346330404281616,
+      "val_bal": 0.7804424855241553,
+      "train_loss_at_best": 0.4720301926136017,
+      "config": "head_only",
+      "fold": 1,
+      "test": {
+        "balanced_accuracy": 0.766032364399161,
+        "accuracy": 0.7570093457943925,
+        "kappa_quadratic": 0.7230632866513029
+      }
+    },
+    {
+      "best_epoch": 6,
+      "stopped_epoch": 12,
+      "best_val_loss": 0.47118374705314636,
+      "val_bal": 0.816875933676556,
+      "train_loss_at_best": 0.32442280650138855,
+      "config": "top4_blocks",
+      "fold": 1,
+      "test": {
+        "balanced_accuracy": 0.8231018795991076,
+        "accuracy": 0.8271028037383178,
+        "kappa_quadratic": 0.8170192200453549
+      }
+    },
+    {
+      "best_epoch": 13,
+      "stopped_epoch": 19,
+      "best_val_loss": 0.6131851673126221,
+      "val_bal": 0.7424967505612666,
+      "train_loss_at_best": 0.4582010507583618,
+      "config": "head_only",
+      "fold": 2,
+      "test": {
+        "balanced_accuracy": 0.7750864280138284,
+        "accuracy": 0.7767441860465116,
+        "kappa_quadratic": 0.7746443723483903
+      }
+    },
+    {
+      "best_epoch": 5,
+      "stopped_epoch": 11,
+      "best_val_loss": 0.5286294221878052,
+      "val_bal": 0.761727519792036,
+      "train_loss_at_best": 0.25021541118621826,
+      "config": "top4_blocks",
+      "fold": 2,
+      "test": {
+        "balanced_accuracy": 0.7842905468198208,
+        "accuracy": 0.786046511627907,
+        "kappa_quadratic": 0.8037701407659634
+      }
+    },
+    {
+      "best_epoch": 11,
+      "stopped_epoch": 17,
+      "best_val_loss": 0.6444205045700073,
+      "val_bal": 0.7140439081615552,
+      "train_loss_at_best": 0.513451337814331,
+      "config": "head_only",
+      "fold": 3,
+      "test": {
+        "balanced_accuracy": 0.7726454305282111,
+        "accuracy": 0.7431192660550459,
+        "kappa_quadratic": 0.7749808543935005
+      }
+    },
+    {
+      "best_epoch": 3,
+      "stopped_epoch": 9,
+      "best_val_loss": 0.5738369822502136,
+      "val_bal": 0.752455170102229,
+      "train_loss_at_best": 0.4593625068664551,
+      "config": "top4_blocks",
+      "fold": 3,
+      "test": {
+        "balanced_accuracy": 0.7899467694257941,
+        "accuracy": 0.7614678899082569,
+        "kappa_quadratic": 0.7703828050426254
+      }
+    },
+    {
+      "best_epoch": 20,
+      "stopped_epoch": 26,
+      "best_val_loss": 0.5333008170127869,
+      "val_bal": 0.7403849394950619,
+      "train_loss_at_best": 0.4851232171058655,
+      "config": "head_only",
+      "fold": 4,
+      "test": {
+        "balanced_accuracy": 0.7504351440521653,
+        "accuracy": 0.7407407407407407,
+        "kappa_quadratic": 0.7052583025830258
+      }
+    },
+    {
+      "best_epoch": 4,
+      "stopped_epoch": 10,
+      "best_val_loss": 0.5244597792625427,
+      "val_bal": 0.7490679880001349,
+      "train_loss_at_best": 0.3829747438430786,
+      "config": "top4_blocks",
+      "fold": 4,
+      "test": {
+        "balanced_accuracy": 0.7981451172940535,
+        "accuracy": 0.8148148148148148,
+        "kappa_quadratic": 0.7755441354292624
+      }
+    }
+  ],
+  "head_only": {
+    "balanced_accuracy": 0.7699050119432069,
+    "accuracy": 0.7606679035250464,
+    "kappa_quadratic": 0.7539889317840367,
+    "recall_per_class": [
+      0.779,
+      0.676,
+      0.854
+    ],
+    "confusion": [
+      [
+        356,
+        85,
+        16
+      ],
+      [
+        58,
+        253,
+        63
+      ],
+      [
+        10,
+        26,
+        211
+      ]
+    ],
+    "mean_val_loss": 0.5856352686882019,
+    "fold_balanced": [
+      0.792,
+      0.766,
+      0.775,
+      0.773,
+      0.75
+    ],
+    "best_epochs": [
+      12,
+      19,
+      13,
+      11,
+      20
+    ],
+    "stopped_epochs": [
+      18,
+      25,
+      19,
+      17,
+      26
+    ]
+  },
+  "top4_blocks": {
+    "balanced_accuracy": 0.7984902483957432,
+    "accuracy": 0.7977736549165121,
+    "kappa_quadratic": 0.7947310647639956,
+    "recall_per_class": [
+      0.825,
+      0.749,
+      0.822
+    ],
+    "confusion": [
+      [
+        377,
+        72,
+        8
+      ],
+      [
+        50,
+        280,
+        44
+      ],
+      [
+        10,
+        34,
+        203
+      ]
+    ],
+    "mean_val_loss": 0.5437462866306305,
+    "fold_balanced": [
+      0.819,
+      0.823,
+      0.784,
+      0.79,
+      0.798
+    ],
+    "best_epochs": [
+      3,
+      6,
+      5,
+      3,
+      4
+    ],
+    "stopped_epochs": [
+      9,
+      12,
+      11,
+      9,
+      10
+    ]
+  },
+  "frozen_logreg": {
+    "balanced_accuracy": 0.7794520212429448,
+    "accuracy": 0.7792207792207793,
+    "kappa_quadratic": 0.7646626431445372,
+    "recall_per_class": [
+      0.823,
+      0.706,
+      0.81
+    ],
+    "confusion": [
+      [
+        376,
+        67,
+        14
+      ],
+      [
+        62,
+        264,
+        48
+      ],
+      [
+        12,
+        35,
+        200
+      ]
+    ]
+  },
+  "top4_minus_frozen_ci95": [
+    -0.005,
+    0.042
+  ],
+  "chosen_by_val_loss": "top4_blocks"
+}

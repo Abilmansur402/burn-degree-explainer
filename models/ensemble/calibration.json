@@ -1,0 +1,265 @@
+{
+ "note": "Out-of-fold estimate: each image scored by 3 models that did not see it. Agreement with Kaggle labels, not clinical truth.",
+ "n_images": 1078,
+ "class_counts": [
+  457,
+  374,
+  247
+ ],
+ "ensemble": {
+  "balanced_accuracy": 0.8203,
+  "accuracy": 0.821,
+  "kappa_quadratic": 0.8221,
+  "correct": 885,
+  "n": 1078,
+  "recall_per_degree": [
+   0.8687,
+   0.746,
+   0.8462
+  ],
+  "under_3rd": 0.1538,
+  "confusion_true_rows": [
+   [
+    397,
+    56,
+    4
+   ],
+   [
+    55,
+    279,
+    40
+   ],
+   [
+    11,
+    27,
+    209
+   ]
+  ]
+ },
+ "members_oof": [
+  {
+   "balanced_accuracy": 0.7985,
+   "accuracy": 0.7978,
+   "kappa_quadratic": 0.7947,
+   "correct": 860,
+   "n": 1078,
+   "recall_per_degree": [
+    0.8249,
+    0.7487,
+    0.8219
+   ],
+   "under_3rd": 0.1781,
+   "confusion_true_rows": [
+    [
+     377,
+     72,
+     8
+    ],
+    [
+     50,
+     280,
+     44
+    ],
+    [
+     10,
+     34,
+     203
+    ]
+   ]
+  },
+  {
+   "balanced_accuracy": 0.7973,
+   "accuracy": 0.8052,
+   "kappa_quadratic": 0.7879,
+   "correct": 868,
+   "n": 1078,
+   "recall_per_degree": [
+    0.8687,
+    0.746,
+    0.7773
+   ],
+   "under_3rd": 0.2227,
+   "confusion_true_rows": [
+    [
+     397,
+     53,
+     7
+    ],
+    [
+     63,
+     279,
+     32
+    ],
+    [
+     16,
+     39,
+     192
+    ]
+   ]
+  },
+  {
+   "balanced_accuracy": 0.7947,
+   "accuracy": 0.7922,
+   "kappa_quadratic": 0.7918,
+   "correct": 854,
+   "n": 1078,
+   "recall_per_degree": [
+    0.86,
+    0.6658,
+    0.8583
+   ],
+   "under_3rd": 0.1417,
+   "confusion_true_rows": [
+    [
+     393,
+     56,
+     8
+    ],
+    [
+     68,
+     249,
+     57
+    ],
+    [
+     13,
+     22,
+     212
+    ]
+   ]
+  }
+ ],
+ "costs": {
+  "standard": {
+   "name": "Обычное (самая вероятная степень)",
+   "C": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0
+    ]
+   ],
+   "oof": {
+    "balanced_accuracy": 0.8203,
+    "accuracy": 0.821,
+    "kappa_quadratic": 0.8221,
+    "correct": 885,
+    "n": 1078,
+    "recall_per_degree": [
+     0.8687,
+     0.746,
+     0.8462
+    ],
+    "under_3rd": 0.1538,
+    "confusion_true_rows": [
+     [
+      397,
+      56,
+      4
+     ],
+     [
+      55,
+      279,
+      40
+     ],
+     [
+      11,
+      27,
+      209
+     ]
+    ]
+   }
+  },
+  "cautious": {
+   "name": "Осторожное (занижение в 3 раза дороже завышения)",
+   "C": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     3,
+     0,
+     1
+    ],
+    [
+     6,
+     3,
+     0
+    ]
+   ],
+   "oof": {
+    "balanced_accuracy": 0.7487,
+    "accuracy": 0.7189,
+    "kappa_quadratic": 0.7239,
+    "correct": 775,
+    "n": 1078,
+    "recall_per_degree": [
+     0.6171,
+     0.7139,
+     0.915
+    ],
+    "under_3rd": 0.085,
+    "confusion_true_rows": [
+     [
+      282,
+      153,
+      22
+     ],
+     [
+      16,
+      267,
+      91
+     ],
+     [
+      2,
+      19,
+      226
+     ]
+    ]
+   }
+  }
+ },
+ "conformal": {
+  "0.10": {
+   "alpha": 0.1,
+   "q_hat": 0.703779,
+   "promised_coverage": 0.9,
+   "coverage_split_check_mean": 0.902,
+   "coverage_split_check_p5": 0.8708,
+   "mean_set_size_split_check": 1.253,
+   "share_single": 0.7597,
+   "accuracy_when_single": 0.8864,
+   "set_size_counts": [
+    819,
+    257,
+    2
+   ]
+  },
+  "0.05": {
+   "alpha": 0.05,
+   "q_hat": 0.833834,
+   "promised_coverage": 0.95,
+   "coverage_split_check_mean": 0.9526,
+   "coverage_split_check_p5": 0.9296,
+   "mean_set_size_split_check": 1.539,
+   "share_single": 0.5213,
+   "accuracy_when_single": 0.9359,
+   "set_size_counts": [
+    562,
+    449,
+    67
+   ]
+  }
+ }
+}

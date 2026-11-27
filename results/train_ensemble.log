@@ -1,0 +1,29 @@
+images 1078 [457 374 247]
+loaded m0.pt {'best_epoch': 7, 'stopped_epoch': 13, 'best_val_loss': 0.4575408399105072, 'val_bal': 0.8259850031354654, 'train_loss_at_best': 0.3059123158454895}
+member1 ep01 val 0.621 val_bal 0.727
+member1 ep02 val 0.597 val_bal 0.730
+member1 ep03 val 0.632 val_bal 0.726
+member1 ep04 val 0.668 val_bal 0.739
+member1 ep05 val 0.621 val_bal 0.754
+member1 ep06 val 0.555 val_bal 0.800
+member1 ep07 val 0.594 val_bal 0.770
+member1 ep08 val 0.566 val_bal 0.807
+member1 ep09 val 0.571 val_bal 0.801
+member1 ep10 val 0.575 val_bal 0.791
+member1 ep11 val 0.596 val_bal 0.806
+member1 ep12 val 0.592 val_bal 0.795
+saved m1.pt {'tag': 'member1', 'best_epoch': 6, 'stopped_epoch': 12, 'best_val_loss': 0.5547065734863281, 'seed': 100} 2.0 min
+member2 ep01 val 0.736 val_bal 0.693
+member2 ep02 val 0.564 val_bal 0.814
+member2 ep03 val 0.520 val_bal 0.813
+member2 ep04 val 0.492 val_bal 0.809
+member2 ep05 val 0.444 val_bal 0.832
+member2 ep06 val 0.431 val_bal 0.862
+member2 ep07 val 0.460 val_bal 0.819
+member2 ep08 val 0.456 val_bal 0.853
+member2 ep09 val 0.499 val_bal 0.822
+member2 ep10 val 0.456 val_bal 0.836
+member2 ep11 val 0.444 val_bal 0.824
+member2 ep12 val 0.447 val_bal 0.818
+saved m2.pt {'tag': 'member2', 'best_epoch': 6, 'stopped_epoch': 12, 'best_val_loss': 0.43130046129226685, 'seed': 101} 4.0 min
+done 4.2 min

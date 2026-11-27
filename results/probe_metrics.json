@@ -1,0 +1,131 @@
+{
+  "loose_groups": 1577,
+  "moondream": {
+    "degree": {
+      "balanced_accuracy": 0.77,
+      "balanced_sd": 0.007,
+      "accuracy": 0.77,
+      "kappa_quadratic": 0.758,
+      "recall_per_class": [
+        0.821,
+        0.689,
+        0.8
+      ],
+      "confusion_3seeds": [
+        [
+          1125,
+          204,
+          42
+        ],
+        [
+          195,
+          773,
+          154
+        ],
+        [
+          36,
+          112,
+          593
+        ]
+      ]
+    },
+    "burn_vs_wound": {
+      "balanced_accuracy": 0.982,
+      "balanced_sd": 0.001,
+      "accuracy": 0.977,
+      "kappa_quadratic": 0.935,
+      "recall_per_class": [
+        0.992,
+        0.973
+      ],
+      "confusion_3seeds": [
+        [
+          1062,
+          9
+        ],
+        [
+          102,
+          3630
+        ]
+      ]
+    }
+  },
+  "convnext": {
+    "degree": {
+      "balanced_accuracy": 0.722,
+      "balanced_sd": 0.005,
+      "accuracy": 0.728,
+      "kappa_quadratic": 0.711,
+      "recall_per_class": [
+        0.796,
+        0.652,
+        0.718
+      ],
+      "confusion_3seeds": [
+        [
+          1092,
+          234,
+          45
+        ],
+        [
+          241,
+          731,
+          150
+        ],
+        [
+          44,
+          165,
+          532
+        ]
+      ]
+    },
+    "burn_vs_wound": {
+      "balanced_accuracy": 0.887,
+      "balanced_sd": 0.005,
+      "accuracy": 0.905,
+      "kappa_quadratic": 0.739,
+      "recall_per_class": [
+        0.853,
+        0.92
+      ],
+      "confusion_3seeds": [
+        [
+          914,
+          157
+        ],
+        [
+          297,
+          3435
+        ]
+      ]
+    }
+  },
+  "shuffled_labels_check": {
+    "balanced_accuracy": 0.325,
+    "balanced_sd": 0.0,
+    "accuracy": 0.336,
+    "kappa_quadratic": -0.026,
+    "recall_per_class": [
+      0.368,
+      0.345,
+      0.263
+    ],
+    "confusion_3seeds": [
+      [
+        168,
+        162,
+        127
+      ],
+      [
+        146,
+        129,
+        99
+      ],
+      [
+        100,
+        82,
+        65
+      ]
+    ]
+  }
+}

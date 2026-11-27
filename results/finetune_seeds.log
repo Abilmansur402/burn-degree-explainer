@@ -1,0 +1,274 @@
+images 1078 {'wound_hidden': 947, 'random_hidden': 947, 'crop': 947, 'text_masked': 250} only burn dataset 130
+s0/f0 ep01 train 0.744 val 0.833 val_bal 0.551
+s0/f0 ep02 train 0.474 val 0.655 val_bal 0.746
+s0/f0 ep03 train 0.439 val 0.621 val_bal 0.725
+s0/f0 ep04 train 0.385 val 0.722 val_bal 0.709
+s0/f0 ep05 train 0.291 val 0.641 val_bal 0.742
+s0/f0 ep06 train 0.283 val 0.655 val_bal 0.746
+s0/f0 ep07 train 0.225 val 0.621 val_bal 0.746
+s0/f0 ep08 train 0.210 val 0.616 val_bal 0.727
+s0/f0 ep09 train 0.236 val 0.709 val_bal 0.771
+s0/f0 early stop at ep9, best ep3
+{"tag": "s0/f0", "best_epoch": 3, "stopped_epoch": 9, "best_val_loss": 0.6206850409507751, "seed": 0, "fold": 0, "test_bal": 0.8194506043352313} elapsed 5.1 min
+s0/f1 ep01 train 0.664 val 0.712 val_bal 0.639
+s0/f1 ep02 train 0.550 val 0.629 val_bal 0.693
+s0/f1 ep03 train 0.450 val 0.508 val_bal 0.802
+s0/f1 ep04 train 0.421 val 0.504 val_bal 0.788
+s0/f1 ep05 train 0.368 val 0.477 val_bal 0.822
+s0/f1 ep06 train 0.324 val 0.471 val_bal 0.811
+s0/f1 ep07 train 0.289 val 0.502 val_bal 0.788
+s0/f1 ep08 train 0.238 val 0.507 val_bal 0.780
+s0/f1 ep09 train 0.216 val 0.512 val_bal 0.784
+s0/f1 ep10 train 0.167 val 0.498 val_bal 0.809
+s0/f1 ep11 train 0.173 val 0.518 val_bal 0.802
+s0/f1 ep12 train 0.139 val 0.515 val_bal 0.815
+s0/f1 early stop at ep12, best ep6
+{"tag": "s0/f1", "best_epoch": 6, "stopped_epoch": 12, "best_val_loss": 0.4712652266025543, "seed": 0, "fold": 1, "test_bal": 0.8231018795991076} elapsed 7.5 min
+s0/f2 ep01 train 0.647 val 0.729 val_bal 0.701
+s0/f2 ep02 train 0.434 val 0.624 val_bal 0.792
+s0/f2 ep03 train 0.349 val 0.569 val_bal 0.782
+s0/f2 ep04 train 0.329 val 0.562 val_bal 0.717
+s0/f2 ep05 train 0.250 val 0.529 val_bal 0.762
+s0/f2 ep06 train 0.219 val 0.564 val_bal 0.763
+s0/f2 ep07 train 0.207 val 0.591 val_bal 0.723
+s0/f2 ep08 train 0.167 val 0.554 val_bal 0.754
+s0/f2 ep09 train 0.130 val 0.574 val_bal 0.758
+s0/f2 ep10 train 0.123 val 0.576 val_bal 0.748
+s0/f2 ep11 train 0.138 val 0.617 val_bal 0.749
+s0/f2 early stop at ep11, best ep5
+{"tag": "s0/f2", "best_epoch": 5, "stopped_epoch": 11, "best_val_loss": 0.5285667181015015, "seed": 0, "fold": 2, "test_bal": 0.7842905468198208} elapsed 9.2 min
+s0/f3 ep01 train 0.655 val 0.720 val_bal 0.691
+s0/f3 ep02 train 0.577 val 0.638 val_bal 0.744
+s0/f3 ep03 train 0.459 val 0.574 val_bal 0.752
+s0/f3 ep04 train 0.406 val 0.569 val_bal 0.804
+s0/f3 ep05 train 0.374 val 0.616 val_bal 0.768
+s0/f3 ep06 train 0.330 val 0.677 val_bal 0.729
+s0/f3 ep07 train 0.277 val 0.580 val_bal 0.773
+s0/f3 ep08 train 0.284 val 0.651 val_bal 0.748
+s0/f3 ep09 train 0.255 val 0.674 val_bal 0.737
+s0/f3 early stop at ep9, best ep3
+{"tag": "s0/f3", "best_epoch": 3, "stopped_epoch": 9, "best_val_loss": 0.5738781094551086, "seed": 0, "fold": 3, "test_bal": 0.7899467694257941} elapsed 10.6 min
+s0/f4 ep01 train 0.697 val 0.716 val_bal 0.678
+s0/f4 ep02 train 0.479 val 0.613 val_bal 0.756
+s0/f4 ep03 train 0.416 val 0.571 val_bal 0.748
+s0/f4 ep04 train 0.383 val 0.525 val_bal 0.749
+s0/f4 ep05 train 0.337 val 0.523 val_bal 0.798
+s0/f4 ep06 train 0.299 val 0.650 val_bal 0.746
+s0/f4 ep07 train 0.340 val 0.541 val_bal 0.757
+s0/f4 ep08 train 0.242 val 0.600 val_bal 0.760
+s0/f4 ep09 train 0.208 val 0.567 val_bal 0.789
+s0/f4 ep10 train 0.191 val 0.609 val_bal 0.766
+s0/f4 early stop at ep10, best ep4
+{"tag": "s0/f4", "best_epoch": 4, "stopped_epoch": 10, "best_val_loss": 0.5245970487594604, "seed": 0, "fold": 4, "test_bal": 0.7981451172940535} elapsed 12.2 min
+s1/f0 ep01 train 0.651 val 0.631 val_bal 0.754
+s1/f0 ep02 train 0.517 val 0.530 val_bal 0.746
+s1/f0 ep03 train 0.451 val 0.488 val_bal 0.767
+s1/f0 ep04 train 0.394 val 0.502 val_bal 0.795
+s1/f0 ep05 train 0.378 val 0.448 val_bal 0.810
+s1/f0 ep06 train 0.313 val 0.452 val_bal 0.812
+s1/f0 ep07 train 0.306 val 0.470 val_bal 0.803
+s1/f0 ep08 train 0.263 val 0.448 val_bal 0.826
+s1/f0 ep09 train 0.272 val 0.466 val_bal 0.833
+s1/f0 ep10 train 0.226 val 0.468 val_bal 0.831
+s1/f0 ep11 train 0.201 val 0.521 val_bal 0.800
+s1/f0 early stop at ep11, best ep5
+{"tag": "s1/f0", "best_epoch": 5, "stopped_epoch": 11, "best_val_loss": 0.44818779826164246, "seed": 1, "fold": 0, "test_bal": 0.793087642097543} elapsed 13.9 min
+s1/f1 ep01 train 0.719 val 0.703 val_bal 0.624
+s1/f1 ep02 train 0.575 val 0.568 val_bal 0.736
+s1/f1 ep03 train 0.519 val 0.593 val_bal 0.725
+s1/f1 ep04 train 0.485 val 0.574 val_bal 0.728
+s1/f1 ep05 train 0.441 val 0.574 val_bal 0.748
+s1/f1 ep06 train 0.383 val 0.521 val_bal 0.763
+s1/f1 ep07 train 0.353 val 0.529 val_bal 0.790
+s1/f1 ep08 train 0.342 val 0.553 val_bal 0.788
+s1/f1 ep09 train 0.301 val 0.533 val_bal 0.794
+s1/f1 ep10 train 0.283 val 0.534 val_bal 0.800
+s1/f1 ep11 train 0.281 val 0.563 val_bal 0.764
+s1/f1 ep12 train 0.276 val 0.587 val_bal 0.751
+s1/f1 early stop at ep12, best ep6
+{"tag": "s1/f1", "best_epoch": 6, "stopped_epoch": 12, "best_val_loss": 0.5206554532051086, "seed": 1, "fold": 1, "test_bal": 0.8145279866332498} elapsed 15.8 min
+s1/f2 ep01 train 0.783 val 0.771 val_bal 0.612
+s1/f2 ep02 train 0.505 val 0.583 val_bal 0.750
+s1/f2 ep03 train 0.470 val 0.532 val_bal 0.762
+s1/f2 ep04 train 0.368 val 0.517 val_bal 0.774
+s1/f2 ep05 train 0.362 val 0.540 val_bal 0.791
+s1/f2 ep06 train 0.257 val 0.459 val_bal 0.827
+s1/f2 ep07 train 0.233 val 0.499 val_bal 0.813
+s1/f2 ep08 train 0.203 val 0.511 val_bal 0.817
+s1/f2 ep09 train 0.176 val 0.519 val_bal 0.817
+s1/f2 ep10 train 0.163 val 0.502 val_bal 0.840
+s1/f2 ep11 train 0.133 val 0.500 val_bal 0.823
+s1/f2 ep12 train 0.133 val 0.526 val_bal 0.809
+s1/f2 early stop at ep12, best ep6
+{"tag": "s1/f2", "best_epoch": 6, "stopped_epoch": 12, "best_val_loss": 0.459121435880661, "seed": 1, "fold": 2, "test_bal": 0.7758793717697827} elapsed 17.6 min
+s1/f3 ep01 train 0.722 val 0.689 val_bal 0.759
+s1/f3 ep02 train 0.587 val 0.526 val_bal 0.785
+s1/f3 ep03 train 0.532 val 0.506 val_bal 0.790
+s1/f3 ep04 train 0.434 val 0.481 val_bal 0.779
+s1/f3 ep05 train 0.387 val 0.457 val_bal 0.797
+s1/f3 ep06 train 0.391 val 0.490 val_bal 0.802
+s1/f3 ep07 train 0.289 val 0.516 val_bal 0.812
+s1/f3 ep08 train 0.274 val 0.505 val_bal 0.785
+s1/f3 ep09 train 0.255 val 0.505 val_bal 0.781
+s1/f3 ep10 train 0.236 val 0.508 val_bal 0.785
+s1/f3 ep11 train 0.215 val 0.521 val_bal 0.790
+s1/f3 early stop at ep11, best ep5
+{"tag": "s1/f3", "best_epoch": 5, "stopped_epoch": 11, "best_val_loss": 0.4569821059703827, "seed": 1, "fold": 3, "test_bal": 0.8086053269232626} elapsed 19.3 min
+s1/f4 ep01 train 0.658 val 0.787 val_bal 0.677
+s1/f4 ep02 train 0.515 val 0.646 val_bal 0.737
+s1/f4 ep03 train 0.464 val 0.570 val_bal 0.760
+s1/f4 ep04 train 0.392 val 0.535 val_bal 0.829
+s1/f4 ep05 train 0.586 val 0.729 val_bal 0.636
+s1/f4 ep06 train 0.351 val 0.540 val_bal 0.798
+s1/f4 ep07 train 0.308 val 0.511 val_bal 0.812
+s1/f4 ep08 train 0.265 val 0.552 val_bal 0.831
+s1/f4 ep09 train 0.200 val 0.530 val_bal 0.814
+s1/f4 ep10 train 0.204 val 0.588 val_bal 0.817
+s1/f4 ep11 train 0.167 val 0.587 val_bal 0.822
+s1/f4 ep12 train 0.140 val 0.529 val_bal 0.843
+s1/f4 ep13 train 0.126 val 0.548 val_bal 0.827
+s1/f4 early stop at ep13, best ep7
+{"tag": "s1/f4", "best_epoch": 7, "stopped_epoch": 13, "best_val_loss": 0.5112180113792419, "seed": 1, "fold": 4, "test_bal": 0.7981832781290775} elapsed 21.3 min
+s2/f0 ep01 train 0.650 val 0.654 val_bal 0.725
+s2/f0 ep02 train 0.485 val 0.447 val_bal 0.825
+s2/f0 ep03 train 0.438 val 0.455 val_bal 0.810
+s2/f0 ep04 train 0.415 val 0.412 val_bal 0.812
+s2/f0 ep05 train 0.390 val 0.385 val_bal 0.807
+s2/f0 ep06 train 0.346 val 0.468 val_bal 0.823
+s2/f0 ep07 train 0.323 val 0.389 val_bal 0.851
+s2/f0 ep08 train 0.264 val 0.407 val_bal 0.836
+s2/f0 ep09 train 0.235 val 0.421 val_bal 0.876
+s2/f0 ep10 train 0.203 val 0.444 val_bal 0.850
+s2/f0 ep11 train 0.197 val 0.471 val_bal 0.819
+s2/f0 early stop at ep11, best ep5
+{"tag": "s2/f0", "best_epoch": 5, "stopped_epoch": 11, "best_val_loss": 0.3853282630443573, "seed": 2, "fold": 0, "test_bal": 0.7557081620155716} elapsed 23.0 min
+s2/f1 ep01 train 0.822 val 0.842 val_bal 0.527
+s2/f1 ep02 train 0.586 val 0.621 val_bal 0.727
+s2/f1 ep03 train 0.524 val 0.632 val_bal 0.727
+s2/f1 ep04 train 0.490 val 0.549 val_bal 0.742
+s2/f1 ep05 train 0.413 val 0.532 val_bal 0.743
+s2/f1 ep06 train 0.332 val 0.552 val_bal 0.767
+s2/f1 ep07 train 0.323 val 0.558 val_bal 0.780
+s2/f1 ep08 train 0.269 val 0.603 val_bal 0.779
+s2/f1 ep09 train 0.241 val 0.597 val_bal 0.729
+s2/f1 ep10 train 0.246 val 0.634 val_bal 0.727
+s2/f1 ep11 train 0.206 val 0.658 val_bal 0.762
+s2/f1 early stop at ep11, best ep5
+{"tag": "s2/f1", "best_epoch": 5, "stopped_epoch": 11, "best_val_loss": 0.5316188931465149, "seed": 2, "fold": 1, "test_bal": 0.816501395975739} elapsed 24.7 min
+s2/f2 ep01 train 0.717 val 0.714 val_bal 0.746
+s2/f2 ep02 train 0.509 val 0.445 val_bal 0.826
+s2/f2 ep03 train 0.472 val 0.451 val_bal 0.877
+s2/f2 ep04 train 0.385 val 0.394 val_bal 0.851
+s2/f2 ep05 train 0.340 val 0.401 val_bal 0.868
+s2/f2 ep06 train 0.294 val 0.403 val_bal 0.846
+s2/f2 ep07 train 0.251 val 0.398 val_bal 0.838
+s2/f2 ep08 train 0.197 val 0.406 val_bal 0.831
+s2/f2 ep09 train 0.183 val 0.419 val_bal 0.824
+s2/f2 ep10 train 0.178 val 0.447 val_bal 0.803
+s2/f2 early stop at ep10, best ep4
+{"tag": "s2/f2", "best_epoch": 4, "stopped_epoch": 10, "best_val_loss": 0.39378970861434937, "seed": 2, "fold": 2, "test_bal": 0.7599099058298536} elapsed 26.2 min
+s2/f3 ep01 train 0.721 val 0.699 val_bal 0.702
+s2/f3 ep02 train 0.552 val 0.486 val_bal 0.831
+s2/f3 ep03 train 0.528 val 0.544 val_bal 0.794
+s2/f3 ep04 train 0.439 val 0.490 val_bal 0.824
+s2/f3 ep05 train 0.391 val 0.563 val_bal 0.798
+s2/f3 ep06 train 0.337 val 0.530 val_bal 0.810
+s2/f3 ep07 train 0.304 val 0.558 val_bal 0.812
+s2/f3 ep08 train 0.286 val 0.597 val_bal 0.770
+s2/f3 early stop at ep8, best ep2
+{"tag": "s2/f3", "best_epoch": 2, "stopped_epoch": 8, "best_val_loss": 0.48614197969436646, "seed": 2, "fold": 3, "test_bal": 0.8290178256887198} elapsed 27.5 min
+s2/f4 ep01 train 0.654 val 0.711 val_bal 0.666
+s2/f4 ep02 train 0.551 val 0.655 val_bal 0.682
+s2/f4 ep03 train 0.498 val 0.588 val_bal 0.711
+s2/f4 ep04 train 0.465 val 0.585 val_bal 0.756
+s2/f4 ep05 train 0.372 val 0.531 val_bal 0.773
+s2/f4 ep06 train 0.378 val 0.573 val_bal 0.757
+s2/f4 ep07 train 0.332 val 0.553 val_bal 0.777
+s2/f4 ep08 train 0.343 val 0.641 val_bal 0.769
+s2/f4 ep09 train 0.256 val 0.569 val_bal 0.808
+s2/f4 ep10 train 0.234 val 0.553 val_bal 0.787
+s2/f4 ep11 train 0.185 val 0.532 val_bal 0.800
+s2/f4 early stop at ep11, best ep5
+{"tag": "s2/f4", "best_epoch": 5, "stopped_epoch": 11, "best_val_loss": 0.531133770942688, "seed": 2, "fold": 4, "test_bal": 0.8044534412955465} elapsed 29.2 min
+source/f0 ep01 train 0.828 val 0.829 val_bal 0.660
+source/f0 ep02 train 0.621 val 0.651 val_bal 0.767
+source/f0 ep03 train 0.474 val 0.477 val_bal 0.807
+source/f0 ep04 train 0.456 val 0.546 val_bal 0.784
+source/f0 ep05 train 0.331 val 0.565 val_bal 0.789
+source/f0 ep06 train 0.299 val 0.517 val_bal 0.807
+source/f0 ep07 train 0.257 val 0.503 val_bal 0.801
+source/f0 ep08 train 0.235 val 0.457 val_bal 0.830
+source/f0 ep09 train 0.220 val 0.493 val_bal 0.807
+source/f0 ep10 train 0.189 val 0.461 val_bal 0.836
+source/f0 ep11 train 0.199 val 0.504 val_bal 0.818
+source/f0 ep12 train 0.175 val 0.487 val_bal 0.818
+source/f0 ep13 train 0.213 val 0.513 val_bal 0.836
+source/f0 ep14 train 0.194 val 0.530 val_bal 0.818
+source/f0 early stop at ep14, best ep8
+{"tag": "source/f0", "best_epoch": 8, "stopped_epoch": 14, "best_val_loss": 0.4572693407535553, "fold": 0, "test_bal": 0.7728793309438471} elapsed 31.0 min
+source/f1 ep01 train 0.740 val 0.766 val_bal 0.728
+source/f1 ep02 train 0.519 val 0.552 val_bal 0.794
+source/f1 ep03 train 0.482 val 0.478 val_bal 0.769
+source/f1 ep04 train 0.359 val 0.399 val_bal 0.822
+source/f1 ep05 train 0.316 val 0.395 val_bal 0.791
+source/f1 ep06 train 0.263 val 0.380 val_bal 0.842
+source/f1 ep07 train 0.277 val 0.389 val_bal 0.849
+source/f1 ep08 train 0.253 val 0.433 val_bal 0.788
+source/f1 ep09 train 0.227 val 0.388 val_bal 0.859
+source/f1 ep10 train 0.196 val 0.399 val_bal 0.863
+source/f1 ep11 train 0.178 val 0.396 val_bal 0.866
+source/f1 ep12 train 0.167 val 0.405 val_bal 0.816
+source/f1 early stop at ep12, best ep6
+{"tag": "source/f1", "best_epoch": 6, "stopped_epoch": 12, "best_val_loss": 0.37966597080230713, "fold": 1, "test_bal": 0.8462668804041581} elapsed 32.5 min
+source/f2 ep01 train 0.822 val 0.746 val_bal 0.670
+source/f2 ep02 train 0.576 val 0.517 val_bal 0.786
+source/f2 ep03 train 0.510 val 0.505 val_bal 0.814
+source/f2 ep04 train 0.447 val 0.516 val_bal 0.781
+source/f2 ep05 train 0.451 val 0.512 val_bal 0.774
+source/f2 ep06 train 0.303 val 0.479 val_bal 0.798
+source/f2 ep07 train 0.339 val 0.550 val_bal 0.786
+source/f2 ep08 train 0.231 val 0.484 val_bal 0.794
+source/f2 ep09 train 0.217 val 0.526 val_bal 0.760
+source/f2 ep10 train 0.203 val 0.529 val_bal 0.796
+source/f2 ep11 train 0.154 val 0.524 val_bal 0.781
+source/f2 ep12 train 0.146 val 0.531 val_bal 0.768
+source/f2 early stop at ep12, best ep6
+{"tag": "source/f2", "best_epoch": 6, "stopped_epoch": 12, "best_val_loss": 0.4785231947898865, "fold": 2, "test_bal": 0.7951631701631702} elapsed 34.0 min
+source/f3 ep01 train 0.843 val 0.771 val_bal 0.661
+source/f3 ep02 train 0.553 val 0.479 val_bal 0.828
+source/f3 ep03 train 0.541 val 0.476 val_bal 0.808
+source/f3 ep04 train 0.377 val 0.375 val_bal 0.836
+source/f3 ep05 train 0.351 val 0.373 val_bal 0.869
+source/f3 ep06 train 0.320 val 0.363 val_bal 0.861
+source/f3 ep07 train 0.325 val 0.389 val_bal 0.869
+source/f3 ep08 train 0.277 val 0.384 val_bal 0.855
+source/f3 ep09 train 0.216 val 0.355 val_bal 0.902
+source/f3 ep10 train 0.252 val 0.419 val_bal 0.882
+source/f3 ep11 train 0.195 val 0.354 val_bal 0.921
+source/f3 ep12 train 0.197 val 0.397 val_bal 0.882
+source/f3 ep13 train 0.154 val 0.337 val_bal 0.911
+source/f3 ep14 train 0.156 val 0.354 val_bal 0.921
+source/f3 ep15 train 0.163 val 0.362 val_bal 0.913
+source/f3 ep16 train 0.134 val 0.372 val_bal 0.897
+source/f3 ep17 train 0.144 val 0.375 val_bal 0.923
+source/f3 ep18 train 0.128 val 0.372 val_bal 0.908
+source/f3 ep19 train 0.157 val 0.420 val_bal 0.872
+source/f3 early stop at ep19, best ep13
+{"tag": "source/f3", "best_epoch": 13, "stopped_epoch": 19, "best_val_loss": 0.33668920397758484, "fold": 3, "test_bal": 0.7329068198633415} elapsed 36.4 min
+source/f4 ep01 train 0.803 val 0.780 val_bal 0.670
+source/f4 ep02 train 0.553 val 0.658 val_bal 0.690
+source/f4 ep03 train 0.489 val 0.543 val_bal 0.804
+source/f4 ep04 train 0.444 val 0.487 val_bal 0.811
+source/f4 ep05 train 0.373 val 0.541 val_bal 0.781
+source/f4 ep06 train 0.385 val 0.513 val_bal 0.814
+source/f4 ep07 train 0.335 val 0.486 val_bal 0.813
+source/f4 ep08 train 0.265 val 0.447 val_bal 0.818
+source/f4 ep09 train 0.252 val 0.485 val_bal 0.829
+source/f4 ep10 train 0.236 val 0.470 val_bal 0.836
+source/f4 ep11 train 0.223 val 0.508 val_bal 0.822
+source/f4 ep12 train 0.210 val 0.473 val_bal 0.820
+source/f4 ep13 train 0.194 val 0.460 val_bal 0.829
+source/f4 ep14 train 0.183 val 0.483 val_bal 0.810
+source/f4 early stop at ep14, best ep8
+{"tag": "source/f4", "best_epoch": 8, "stopped_epoch": 14, "best_val_loss": 0.44719135761260986, "fold": 4, "test_bal": 0.8360393839740848} elapsed 38.2 min
+done 38.2 min

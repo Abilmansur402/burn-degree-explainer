@@ -1,0 +1,140 @@
+{
+  "minutes": 0.8,
+  "n": 215,
+  "per_run": [
+    {
+      "best_epoch": 2,
+      "stopped_epoch": 2,
+      "best_val_loss": 0.7842437028884888,
+      "val_bal": 0.6712035423925667,
+      "train_loss_at_best": 0.7237576246261597,
+      "config": "head_only",
+      "fold": 0,
+      "test": {
+        "balanced_accuracy": 0.7666147238038158,
+        "accuracy": 0.7627906976744186,
+        "kappa_quadratic": 0.729278243204674
+      }
+    },
+    {
+      "best_epoch": 2,
+      "stopped_epoch": 2,
+      "best_val_loss": 0.6552554368972778,
+      "val_bal": 0.7463922764227643,
+      "train_loss_at_best": 0.4741828739643097,
+      "config": "top4_blocks",
+      "fold": 0,
+      "test": {
+        "balanced_accuracy": 0.8089681350514434,
+        "accuracy": 0.8093023255813954,
+        "kappa_quadratic": 0.8134263598181124
+      }
+    }
+  ],
+  "head_only": {
+    "balanced_accuracy": 0.7666147238038158,
+    "accuracy": 0.7627906976744186,
+    "kappa_quadratic": 0.729278243204674,
+    "recall_per_class": [
+      0.798,
+      0.662,
+      0.84
+    ],
+    "confusion": [
+      [
+        75,
+        16,
+        3
+      ],
+      [
+        14,
+        47,
+        10
+      ],
+      [
+        5,
+        3,
+        42
+      ]
+    ],
+    "mean_val_loss": 0.7842437028884888,
+    "fold_balanced": [
+      0.767
+    ],
+    "best_epochs": [
+      2
+    ],
+    "stopped_epochs": [
+      2
+    ]
+  },
+  "top4_blocks": {
+    "balanced_accuracy": 0.8089681350514434,
+    "accuracy": 0.8093023255813954,
+    "kappa_quadratic": 0.8134263598181124,
+    "recall_per_class": [
+      0.84,
+      0.746,
+      0.84
+    ],
+    "confusion": [
+      [
+        79,
+        15,
+        0
+      ],
+      [
+        11,
+        53,
+        7
+      ],
+      [
+        3,
+        5,
+        42
+      ]
+    ],
+    "mean_val_loss": 0.6552554368972778,
+    "fold_balanced": [
+      0.809
+    ],
+    "best_epochs": [
+      2
+    ],
+    "stopped_epochs": [
+      2
+    ]
+  },
+  "frozen_logreg": {
+    "balanced_accuracy": 0.7681170712216563,
+    "accuracy": 0.772093023255814,
+    "kappa_quadratic": 0.7472053068459014,
+    "recall_per_class": [
+      0.798,
+      0.746,
+      0.76
+    ],
+    "confusion": [
+      [
+        75,
+        16,
+        3
+      ],
+      [
+        10,
+        53,
+        8
+      ],
+      [
+        3,
+        9,
+        38
+      ]
+    ]
+  },
+  "top4_minus_frozen_ci95": [
+    -0.015,
+    0.097
+  ],
+  "chosen_by_val_loss": "top4_blocks"
+}

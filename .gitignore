@@ -1,0 +1,27 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+
+# photos are not redistributed: download them from Kaggle (see README); the manifests stay
+data/*
+!data/eval_set.csv
+!data/files_raw.csv
+Dataset.zip
+*.zip
+
+# large weights live in the GitHub release (scripts/download_weights.py)
+models/burn_degree.pt
+models/ensemble/m*.pt
+models/ensemble/reference.npz
+*.part
+
+# cached features (recomputed by the scripts)
+results/*.npy
+
+# private / duplicate working material
+ebis_request/
+presentation/
+New_Items/
+burn_ideas/
+burn_pipeline.ipynb

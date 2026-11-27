@@ -1,0 +1,147 @@
+{
+  "n_images": 1601,
+  "n_burn": 1244,
+  "n_other_wound": 357,
+  "burn_yesno": {
+    "unparsed": 0,
+    "sensitivity": 0.8745980707395499,
+    "specificity": 0.011204481792717087,
+    "balanced_accuracy": 0.44290127626613346
+  },
+  "wound_type_burn": {
+    "sensitivity": 0.4364951768488746,
+    "specificity": 0.8879551820728291,
+    "balanced_accuracy": 0.6622251794608518,
+    "answers": {
+      "burn": 583,
+      "cut": 444,
+      "laceration": 201,
+      "abrasion": 174,
+      "ingrown nail": 104,
+      "bruise": 95
+    }
+  },
+  "degree_n": {
+    "1": 457,
+    "2": 374,
+    "3": 247
+  },
+  "majority_accuracy": 0.42393320964749537,
+  "degree_plain": {
+    "unparsed": 55,
+    "accuracy": 0.4044526901669759,
+    "balanced_accuracy": 0.4414498771016917,
+    "balanced_accuracy_ci95": [
+      0.4186872316256737,
+      0.4636236191241867
+    ],
+    "kappa_quadratic": 0.2691829624831499,
+    "pred_share": {
+      "0": 0.05102040816326531,
+      "1": 0.39981447124304265,
+      "2": 0.0055658627087198514,
+      "3": 0.5435992578849722
+    },
+    "confusion_rows_true_cols_0123": [
+      [
+        38,
+        234,
+        0,
+        185
+      ],
+      [
+        11,
+        156,
+        4,
+        203
+      ],
+      [
+        6,
+        41,
+        2,
+        198
+      ]
+    ]
+  },
+  "degree_reversed": {
+    "unparsed": 30,
+    "accuracy": 0.22727272727272727,
+    "balanced_accuracy": 0.3281810966671851,
+    "balanced_accuracy_ci95": [
+      0.32026821216997564,
+      0.3352848486297382
+    ],
+    "kappa_quadratic": -0.00434327338948326,
+    "pred_share": {
+      "0": 0.027829313543599257,
+      "1": 0.0037105751391465678,
+      "2": 0.0055658627087198514,
+      "3": 0.9628942486085343
+    },
+    "confusion_rows_true_cols_0123": [
+      [
+        23,
+        1,
+        0,
+        433
+      ],
+      [
+        3,
+        2,
+        4,
+        365
+      ],
+      [
+        4,
+        1,
+        2,
+        240
+      ]
+    ]
+  },
+  "degree_clinical": {
+    "unparsed": 6,
+    "accuracy": 0.41187384044526903,
+    "balanced_accuracy": 0.4595414656859942,
+    "balanced_accuracy_ci95": [
+      0.4303825048637721,
+      0.4878432438044317
+    ],
+    "kappa_quadratic": 0.20675440029786218,
+    "pred_share": {
+      "0": 0.0055658627087198514,
+      "1": 0.24582560296846012,
+      "2": 0.39332096474953615,
+      "3": 0.35528756957328383
+    },
+    "confusion_rows_true_cols_0123": [
+      [
+        3,
+        104,
+        218,
+        132
+      ],
+      [
+        1,
+        134,
+        164,
+        75
+      ],
+      [
+        2,
+        27,
+        42,
+        176
+      ]
+    ]
+  },
+  "degree_plain_vs_reversed_agreement": 0.577922077922078,
+  "detect": {
+    "images": 1058,
+    "no_detection": 91,
+    "mean_boxes": 1.2655954631379962,
+    "mean_union_iou": 0.3044035483748008,
+    "median_union_iou": 0.2538511727223427,
+    "gt_box_recall_iou50": 0.18857142857142858
+  }
+}

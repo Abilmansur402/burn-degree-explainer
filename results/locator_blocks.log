@@ -1,0 +1,9 @@
+photos: 947 with burn boxes, 372 non-burn wounds; held-out Wound burns 59
+tokens ready 0.3 min, GPU 9.5 GB
+{"block": 12, "patch_auroc": 0.9069, "pointing_game": 0.8184, "mean_iou_best": 0.4532, "threshold": 0.7, "image_auroc_wound_burns_vs_nonburns": 0.8324, "nonburn_flagged_at_threshold": 0.879, "wound_burns_found_at_threshold": 1.0} 6.3 min
+{"block": 18, "patch_auroc": 0.9069, "pointing_game": 0.812, "mean_iou_best": 0.4494, "threshold": 0.7, "image_auroc_wound_burns_vs_nonburns": 0.9534, "nonburn_flagged_at_threshold": 0.6452, "wound_burns_found_at_threshold": 1.0} 10.3 min
+{"block": 23, "patch_auroc": 0.9075, "pointing_game": 0.8279, "mean_iou_best": 0.4532, "threshold": 0.7, "image_auroc_wound_burns_vs_nonburns": 0.941, "nonburn_flagged_at_threshold": 0.6559, "wound_burns_found_at_threshold": 1.0} 10.9 min
+chosen block 23
+saved 11.0 min
+
+[exited with code 0]

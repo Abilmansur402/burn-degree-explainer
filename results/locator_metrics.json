@@ -1,0 +1,18 @@
+{
+ "chosen_block": 23,
+ "by_block": {
+  "23": {
+   "block": 23,
+   "patch_auroc": 0.9078,
+   "pointing_game": 0.8173,
+   "mean_iou_best": 0.4533,
+   "threshold": 0.7,
+   "image_auroc_wound_burns_vs_nonburns": 0.9457,
+   "nonburn_flagged_at_threshold": 0.6478,
+   "wound_burns_found_at_threshold": 1.0,
+   "image_threshold": 0.8088,
+   "image_threshold_burns_found": 0.9492,
+   "image_threshold_nonburn_flagged": 0.3065
+  }
+ }
+}

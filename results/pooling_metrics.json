@@ -1,0 +1,83 @@
+{
+  "minutes": 1.6,
+  "n": 1078,
+  "seeds": 3,
+  "mean": {
+    "balanced_accuracy": 0.7738,
+    "correct": 828.3333,
+    "kappa_quadratic": 0.7678,
+    "under_3rd": 0.1565,
+    "per_split_balanced": [
+      0.7778,
+      0.7676,
+      0.7759
+    ]
+  },
+  "max": {
+    "balanced_accuracy": 0.7568,
+    "correct": 810.6667,
+    "kappa_quadratic": 0.7382,
+    "under_3rd": 0.1727,
+    "per_split_balanced": [
+      0.7521,
+      0.754,
+      0.7642
+    ]
+  },
+  "lse": {
+    "balanced_accuracy": 0.7762,
+    "correct": 833.6667,
+    "kappa_quadratic": 0.7658,
+    "under_3rd": 0.1687,
+    "per_split_balanced": [
+      0.7901,
+      0.7639,
+      0.7746
+    ]
+  },
+  "lse_channel": {
+    "balanced_accuracy": 0.7749,
+    "correct": 832.3333,
+    "kappa_quadratic": 0.7624,
+    "under_3rd": 0.1646,
+    "per_split_balanced": [
+      0.7831,
+      0.7661,
+      0.7754
+    ]
+  },
+  "max_minus_mean_ci95": [
+    -0.034,
+    -0.0005
+  ],
+  "lse_minus_mean_ci95": [
+    -0.0059,
+    0.0108
+  ],
+  "lse_channel_minus_mean_ci95": [
+    -0.0087,
+    0.0113
+  ],
+  "beta_lse_per_fold": [
+    0.527,
+    0.443,
+    0.505,
+    0.492,
+    0.52,
+    0.418,
+    0.502,
+    0.473,
+    0.575,
+    0.458,
+    0.487,
+    0.424,
+    0.441,
+    0.42,
+    0.442
+  ],
+  "beta_lse_channel_quantiles_5_50_95": [
+    0.765,
+    1.024,
+    1.354
+  ]
+}
